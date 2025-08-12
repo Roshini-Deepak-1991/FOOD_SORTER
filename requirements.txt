@@ -1,0 +1,14 @@
+pandas
+groq
+llm
+# retreiver
+# .
+# rag-pipeline
+# ragpipe
+
+streamlit
+pandas
+scikit-learn
+openai
+groq
+textblob
