@@ -106,7 +106,7 @@ with col1:
         else:
             st.warning("Please enter at least one ingredient.")
 
-    # Mood-Based/Event-Based Menu Recommendation
+    # Mood-Based/Event-Based Menu Recommendation.
     st.subheader("😊 Mood-Based Menu Recommendations")
     mood_input = st.text_area("Tell us how you're feeling or about the event/situation:")
     if st.button("Get Menu Recommendation"):
